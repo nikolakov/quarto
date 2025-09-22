@@ -1,0 +1,44 @@
+.piece {
+  width: 100%;
+  height: 100%;
+  border: 2px solid currentColor;
+  background-color: #fafafa;
+
+  display: grid;
+  grid-template-rows: auto auto;
+  grid-template-columns: auto auto;
+  justify-content: space-around;
+  align-content: space-around;
+
+  position: relative;
+  color: #222;
+}
+
+.dark {
+  background-color: black;
+  color: #fafafa;
+}
+
+.round {
+  border-radius: 50%;
+}
+
+.short {
+  width: calc(3 / 4 * 100%);
+  height: calc(3 / 4 * 100%);
+}
+
+.selected {
+  box-shadow: 0 0 0 4px blue;
+}
+
+.hole {
+  border-radius: 50%;
+  width: calc(2 / 3 * 100%);
+  height: calc(2 / 3 * 100%);
+  border: 2px solid currentColor;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
