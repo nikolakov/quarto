@@ -20,7 +20,7 @@ export function Cell({ idx, state }: Props) {
 
   return (
     <div className={classes.cell} ref={setNodeRef} style={style}>
-      {state ? (
+      {state !== undefined ? (
         <div className={classes.pieceContainer}>
           <Piece pieceId={state} />
         </div>
